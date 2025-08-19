@@ -1,0 +1,118 @@
+.inicial{
+   height:60rem;
+   width:122rem;
+   border: 1px solid black;
+   
+   background-image: url(https://wallpapers.com/images/hd/agriculture-pictures-96za4y7ebqzc0nch.jpg);
+   background-repeat: no-repeat;
+   background-size: cover ;
+   z-index:500000;
+   position:fixed;
+   margin-left: -1.2rem;
+   margin-top: -1.2rem;
+   opacity: 0;
+   filter: contrast(80%);
+   animation: imagem 10s infinite;
+   animation-delay: 1s;
+
+}
+.inicial2{
+    height:60rem;
+    width:122rem;
+    border: 1px solid black;
+    
+    background-image: url(https://wallpapers.com/images/hd/growingtrees-with-soil-in-a-hands-wmd6mn3yi0cykl72.jpg);
+    background-repeat: no-repeat;
+    background-size: cover ;
+    z-index:500000;
+    position:fixed;
+    margin-left: 1.2rem;
+    margin-top: 1.5rem;
+    opacity: 0;
+    filter:saturate(130%);
+    animation: imagem 10s infinite;
+    animation-delay: 0.2s;
+ }
+
+ @keyframes imagem {
+    0%{
+        opacity:0;
+    }
+    2%{
+        opacity:1;
+    }
+    80%{
+        opacity: 1;
+    }
+    100%{
+        opacity:0;
+        
+    }
+ }
+
+ .inicial3{
+    height:60rem;
+    width:122rem;
+    border: 1px solid black;
+    
+    background-image: url(https://static.vecteezy.com/ti/fotos-gratis/p2/29332541-ai-generativo-agricultores-maos-sobre-fazenda-plantas-realista-imagem-ultra-hd-alto-projeto-muito-detalhado-gratis-foto.jpg);
+    background-repeat: no-repeat;
+    background-size: cover ;
+    z-index:500000;
+    position:fixed;
+    margin-left: -1.2rem;
+    margin-top: -1.5rem;
+    opacity: 0;
+    filter:saturate(130%);
+    animation: imagem 10s infinite;
+    animation-delay: 4s;
+ }
+
+ .login{
+    width: 40rem;
+    height: 30rem;
+
+    z-index: 1000000000000000;
+/* From https://css.glass */
+background: rgba(0, 0, 0, 0.27);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(255, 252, 252, 0.1);
+backdrop-filter: blur(6.2px);
+-webkit-backdrop-filter: blur(4.2px);
+margin: 12% 32% auto;
+opacity:0;
+
+
+    position:fixed;
+    animation: sla 1.5s forwards;
+ }
+ @keyframes sla {
+    0%{
+      opacity: 0;
+    }
+    2%{
+        opacity: 1;
+        width: 4rem;
+    height: 3rem;
+    }
+    100%{
+        opacity: 1;
+        width: 40rem;
+    height: 30rem;
+    }
+ }
+ .initial{
+    opacity:0;
+    animation: opacidade 0.5s forwards;
+    animation-delay: 1s;
+    position:fixed;
+    z-index: 1111111111111111;
+ }
+ @keyframes opacidade {
+    0%{
+opacity: 0;
+    }
+    100%{
+        opacity:1;
+    }
+ }
